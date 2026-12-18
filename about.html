@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; frame-src 'none'; form-action 'self'; upgrade-insecure-requests">
+<link rel="icon" type="image/png" href="Neon%20Graffiti%20Crown%20House.png?v=2">
+<link rel="apple-touch-icon" href="Neon%20Graffiti%20Crown%20House.png?v=2">
+<meta name="description" content="Meet Rowdy, the creator behind RaizedRowdy and The Rowdy House. Gaming, creativity, community, and the story behind the House.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+<title>About the Creator | RaizedRowdy</title>
+<style>
+:root{color-scheme:dark;--red:#f10404;--deep-red:#7d101d;--green:#91c92b;--black:#070707;--muted:#aeb4bd;--panel:#111}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;background:#070707;color:#f6f2f2;font:17px/1.65 "Rajdhani",sans-serif;font-weight:600;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 0,#160002 0,transparent 42%),repeating-linear-gradient(135deg,#0b0b0b 0 16px,#101010 16px 32px)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at center,transparent 35%,#000b 100%)}
+a{color:inherit}.topline{height:5px;background:linear-gradient(90deg,transparent,var(--red),#f10404,var(--red),transparent);box-shadow:0 0 24px #f1040433}
+.hero{position:relative;isolation:isolate;min-height:590px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr);align-items:center;gap:30px;padding:55px max(7vw,28px) 65px;border-bottom:1px solid #4a070c;overflow:hidden;background:radial-gradient(ellipse at 78% 48%,#2a0004cc,transparent 44%),linear-gradient(180deg,#0e0304,#080808)}
+.hero:before{content:"";position:absolute;inset:16px 18px;border:1px solid #5b080f;pointer-events:none;clip-path:polygon(0 0,98% 0,100% 4%,100% 100%,2% 100%,0 96%)}
+.hero-copy{position:relative;z-index:2;max-width:680px}
+.kicker{color:#f10404;font-family:"Barlow Condensed",sans-serif;font-size:17px;letter-spacing:.22em;text-transform:uppercase}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;line-height:.98;margin:18px 0}
+h1{font-size:clamp(3.5rem,8vw,7.4rem);letter-spacing:.015em;color:#f10404;text-shadow:4px 5px 0 #370811,0 0 26px #7d101d55}
+h1 span{display:block;color:#f10404;font-family:"Rubik Spray Paint","Barlow Condensed",sans-serif;font-size:clamp(3.15rem,7.2vw,6.7rem);font-weight:400;letter-spacing:.025em;line-height:1.12;text-shadow:3px 4px 0 #370811,0 0 24px #f1040455,-1px 0 0 #f10404;transform:rotate(-1deg);transform-origin:left center}
+.tagline{max-width:610px;color:#dedee2;font-size:1.13rem;margin:22px 0}
+.stamp{display:inline-block;margin-top:12px;padding:9px 16px;border:1px solid #4a080d;background:#10090a;color:#f6f2f2;font-family:"Barlow Condensed",sans-serif;font-size:14px;letter-spacing:.1em;text-transform:uppercase;transform:skew(-4deg)}
+.stamp b{color:var(--green);margin-right:6px}
+.hero-art{position:relative;z-index:1;display:flex;justify-content:center;align-items:center;min-height:430px}
+.hero-art:before{content:"";position:absolute;width:min(42vw,470px);aspect-ratio:1;border:1px solid #4a080d;border-radius:50%;box-shadow:0 0 28px #f1040433,inset 0 0 36px #f1040418}
+.hero-art img{position:relative;width:min(100%,560px);max-height:530px;object-fit:contain;filter:drop-shadow(0 0 25px #f1040433);mix-blend-mode:screen}
+.wrap{max-width:1120px;margin:0 auto;padding:34px 24px 65px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:18px 20px;margin-bottom:22px;background:linear-gradient(100deg,#0e0304,#101010);border:1px solid #4a080d;box-shadow:0 12px 34px #0009}
+.intro strong{display:block;font-family:"Barlow Condensed",sans-serif;font-size:19px;letter-spacing:.08em;text-transform:uppercase}
+.intro small{color:var(--muted)}
+.nav{display:flex;gap:9px;flex-wrap:nowrap;white-space:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#7d101d #0e0304}.nav a,.social a{padding:10px 15px;border:1px solid #5b0a12;background:#0e0304;text-decoration:none;font-family:"Barlow Condensed",sans-serif;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+.nav a:hover,.social a:hover{background:#4a080d;border-color:var(--red);box-shadow:0 0 22px #f1040433;transform:translateY(-2px)}
+.card{position:relative;margin:22px 0;padding:30px 34px;background:linear-gradient(145deg,#151515,#0c0c0c);border:1px solid #4b0b11;box-shadow:0 16px 38px #0008;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;left:0;width:100px;height:3px;background:var(--red);box-shadow:0 0 15px #f10404}
+.card h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 18px}
+.num{color:var(--red);margin-right:12px}
+.card p{color:#d6d6da;margin:12px 0}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.story-banner{width:100%;display:block;border:1px solid #5a0b12;box-shadow:0 12px 32px #0009}
+.callout{border-left:4px solid var(--green);padding:14px 18px;background:#10130b;color:#e5e8df;margin:20px 0}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.feature{padding:18px;background:#101010;border:1px solid #4b0b11}
+.feature b{display:block;color:var(--green);font-family:"Barlow Condensed",sans-serif;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+.feature p{font-size:.98rem;margin-bottom:0}
+.social{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.social a{padding:13px 19px;font-size:15px}
+.social .primary{background:#f10404;border-color:var(--red);box-shadow:0 0 18px #f104042b}
+.closing{text-align:center;padding:42px 24px;border:1px solid #5a080f;background:radial-gradient(ellipse at center,#250004,#0b0b0b 72%)}
+.closing h2{font-size:clamp(2.1rem,5vw,4rem);margin:0}
+.closing h2 span{color:var(--red)}
+.closing p{color:#d4d4d8}
+.bottom{display:flex;justify-content:space-between;gap:20px;padding:24px 4px;color:var(--muted);font-size:14px}.bottom b{color:#f4f4f4}
+footer{text-align:center;padding:18px;border-top:1px solid #4a080d;color:#92929a;font-size:13px}footer span{color:var(--red)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;padding:48px 24px 40px;text-align:center}.hero-copy{margin:auto}.hero-art{min-height:280px}.hero-art img{max-height:350px;width:min(90%,420px)}.tagline{margin:20px auto}.intro{grid-template-columns:1fr;align-items:start}.nav{width:100%;max-width:100%;overflow-x:auto}.nav a{flex:0 0 auto;text-align:center;white-space:nowrap}.story-grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr}.bottom{flex-direction:column}.card{padding:25px 22px}}
+@media(max-width:430px){.hero{padding:40px 18px}.kicker{font-size:13px;letter-spacing:.15em}h1{font-size:3.2rem}.wrap{padding:22px 13px 45px}.card{padding:22px 18px}.nav a{font-size:10px;padding:10px 8px}.social{flex-direction:column}.social a{text-align:center}}
+
+.site-disclaimer{max-width:1120px;margin:0 auto 22px;padding:14px 18px;border:1px solid #5b0a12;border-left:4px solid #f10404;background:linear-gradient(100deg,#1a080b,#0c0c0c);color:#d7d7dc;font:600 14px/1.55 "Rajdhani",sans-serif;box-shadow:0 10px 28px #0008}
+.site-disclaimer strong{display:block;margin-bottom:3px;color:#f10404;font:800 15px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.site-disclaimer p{margin:0}
+@media(max-width:700px){.site-disclaimer{margin:0 13px 18px;padding:12px 14px;font-size:13px}}
+
+
+/* Rowdy House graffiti display typography */
+h1,h2{font-family:"Rubik Spray Paint","Barlow Condensed",sans-serif;font-weight:400;letter-spacing:.015em}
+h1 span{font-family:inherit}
+
+
+/* Creator introduction video */
+.creator-video{margin:22px 0 28px;padding:26px 28px;background:linear-gradient(145deg,#171010,#090909);border:1px solid #5b0a12;box-shadow:0 16px 38px #0009;position:relative;overflow:hidden}
+.creator-video:before{content:"";position:absolute;top:0;left:0;width:115px;height:3px;background:var(--red);box-shadow:0 0 18px #f10404aa}
+.creator-video h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 8px}
+.creator-video .video-subtitle{margin:0 0 18px;color:#d6d6da}
+.creator-video video{display:block;width:100%;max-height:620px;aspect-ratio:16/9;object-fit:contain;background:#000;border:1px solid #4a080d;box-shadow:0 0 24px #f1040422}
+.creator-video video:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+@media(max-width:600px){.creator-video{padding:20px 16px}.creator-video video{aspect-ratio:16/9}}
+
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="hero">
+  <div class="hero-copy">
+    <div class="kicker">The Rowdy House • Meet the Creator</div>
+    <h1>I'm <span>RaizedRowdy</span></h1>
+    <p class="tagline">Husband. Proud dad of four. Gamer, creator, fishing-and-hiking enthusiast, and the social butterfly behind The Rowdy House.</p>
+    <div class="stamp"><b>✦</b> Different stories. Same damn house.</div>
+  </div>
+  <div class="hero-art"><img src="Gritty%20Red%20Halftone%20Beanie%20Portrait.png" alt="RaizedRowdy portrait in black, white, and red halftone style"></div>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div><strong>About the Creator</strong><small>The person behind RaizedRowdy, The Rowdy House, and Housekeeper.</small></div>
+    <nav class="nav" aria-label="Site navigation">
+      <a href="index.html">Bot Guide</a><a href="reviews.html">Reviews</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="about.html" aria-current="page">About the Creator</a>
+    </nav>
+  </div>
+
+
+  <section class="creator-video" aria-labelledby="creator-video-title">
+    <h2 id="creator-video-title">MEET THE CREATOR</h2>
+    <p class="video-subtitle">A little introduction to the person behind The Rowdy House.</p>
+    <video controls playsinline preload="metadata">
+      <source src="assets/creator-intro.mp4" type="video/mp4">
+      Your browser does not support HTML video playback.
+    </video>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">01 /</span> The Person Behind the Name</h2>
+    <div class="story-grid">
+      <div>
+        <p>I'm Rowdy, better known online as <b>RaizedRowdy</b>. I'm married to an amazing woman who keeps me grounded, and I'm a proud dad of four kids I proudly call my homies. My family is my foundation, my motivation, and the reason behind a lot of what I do.</p>
+        <p>I'm creative, curious, sarcastic, a little weird, and pretty blunt. I've usually got seventeen ideas running at once, and at least three of them are probably turning into projects. I love gaming, fishing, hiking, building things, meeting people, and having the kind of conversations that turn strangers into friends.</p>
+        <p>I'm a social butterfly at heart. I care deeply, sometimes more than a stranger on the internet probably should, and I believe people deserve to be treated like real people, not just usernames on a screen.</p>
+      </div>
+      <img class="story-banner" src="A6121688-0791-492D-BCFC-CB7B45EC047A.png" alt="RaizedRowdy creator banner">
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">02 /</span> How It Started</h2>
+    <p>A handful of years ago, I had a difficult experience after a bad reaction to medication. Streaming began during that chapter of my life as a way to find an outlet, stay creative, and connect with people.</p>
+    <p>What started as one small way to spend my time grew into something I never expected. I kept creating, experimenting, learning, and building. One project led to another, and before long there was a whole world of Rowdy ideas taking shape.</p>
+    <div class="callout"><b>What began as an outlet became a community.</b> The Rowdy House grew from the simple idea that the connections we make should last longer than a stream.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">03 /</span> Why I Built The Rowdy House</h2>
+    <p>Streaming is fun, but I wanted a place where the conversations could keep going after the stream ended. I built The Rowdy House for the social side of it all: meeting people, making friends, gaming together, sharing ideas, and having somewhere to belong.</p>
+    <p>My wife and I are building a community of real people with real feelings, real goals, different backgrounds, and their own stories. Nobody has to have life figured out to be welcome here. We want a place where people can show up as themselves, support each other, celebrate the wins, and talk through the rough days too.</p>
+    <div class="feature-grid">
+      <div class="feature"><b>Real Connections</b><p>Good conversations, new friendships, and people who remember there's a human behind every username.</p></div>
+      <div class="feature"><b>Shared Interests</b><p>Gaming, voice chats, community events, creative projects, and plenty of random side quests.</p></div>
+      <div class="feature"><b>Room to Be You</b><p>A welcoming place to laugh, learn, share goals, and be yourself without pretending to be someone else.</p></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">04 /</span> Always Building Something</h2>
+    <p>Creating is a big part of who I am. I enjoy turning ideas into things people can see, use, and enjoy, from stream graphics and animations to community projects and custom tools.</p>
+    <p>One of those projects is <b>Housekeeper</b>, our Rowdy House Discord bot. It helps bring community features, events, server utilities, and a little organization to the chaos. I like learning how things work and then finding ways to make them better. Sometimes that means a new feature. Sometimes it means troubleshooting until the computer finally agrees to cooperate.</p>
+    <p>When I'm not gaming or building something online, I'm happiest spending time with my family, getting outdoors, fishing, or finding a new trail to explore.</p>
+  </section>
+
+  <section class="closing">
+    <div class="kicker">The door is open</div>
+    <h2>Different backgrounds.<br><span>Different stories.</span><br>Same damn house.</h2>
+    <p>Whether you found me through a stream, a video, or a friend, there's room in the House for good people.</p>
+    <div class="social">
+      <a class="primary" href="https://kick.com/raizedrowdyy" target="_blank" rel="noopener noreferrer">Watch on Kick</a>
+      <a href="https://discord.gg/5ad53xs6MM" target="_blank" rel="noopener noreferrer">Join The Rowdy House</a>
+      <a href="https://www.tiktok.com/@raizedrowdy93" target="_blank" rel="noopener noreferrer">Follow on TikTok</a>
+    </div>
+  </section>
+
+  <div class="bottom"><span><b>The Rowdy House</b><br>Built for the homies. Kept running by Housekeeper.</span><span>Blacktop • Redline • A touch of green</span></div>
+</main>
+
+<aside class="site-disclaimer" aria-label="Project availability disclaimer">
+  <strong>Personal Project &amp; Availability Notice</strong>
+  <p>Housekeeper is currently a personal project maintained for the creator's own use. Any access shared with The Rowdy House community is offered as a courtesy, not as a promise of an ongoing service. The app, bot, website, and individual features may change, be paused, or be discontinued at any time. Continued availability, uninterrupted operation, and future support are not guaranteed. If the project's purpose or availability model changes, this notice will be updated.</p>
+</aside>
+
+<p class="date" style="text-align:center;margin:0 12px 14px;color:#888"><b>Source review:</b> December 14, 2026</p><footer>© 2026 <span>The Rowdy House</span> • RaizedRowdy</footer>
+</body>
+</html>

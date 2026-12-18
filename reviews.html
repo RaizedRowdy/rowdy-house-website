@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080808">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self' https://*.workers.dev; frame-src 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta name="description" content="Share your experience with Housekeeper. Rate the bot and leave feedback for The Rowdy House.">
+<link rel="icon" type="image/png" href="Neon%20Graffiti%20Crown%20House.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Rajdhani:wght@400;500;600;700&family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
+<title>Reviews | The Housekeeper</title>
+<style>
+:root{color-scheme:dark;--red:#f10404;--green:#91c92b;--muted:#aeb4bd}
+*{box-sizing:border-box}body{margin:0;background:#070707;color:#f6f2f2;font:600 17px/1.6 Rajdhani,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 50% 0,#160002 0,transparent 42%),repeating-linear-gradient(135deg,#0b0b0b 0 16px,#101010 16px 32px)}
+.topline{height:5px;background:linear-gradient(90deg,transparent,var(--red),#f10404,var(--red),transparent);box-shadow:0 0 24px #f1040433}
+.hero{position:relative;min-height:350px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:25px;padding:38px max(7vw,25px);border-bottom:1px solid #4a070c;background:radial-gradient(ellipse at 78% 48%,#2a0004cc,transparent 44%),linear-gradient(180deg,#0e0304,#080808);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:16px 18px;border:1px solid #5b080f;pointer-events:none}
+.kicker{color:var(--red);font:700 16px "Barlow Condensed",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+h1,h2{font-family:"Rubik Spray Paint","Barlow Condensed",sans-serif;font-weight:400;line-height:1.05}
+h1{font-size:clamp(2.8rem,6vw,5.7rem);color:var(--red);margin:15px 0;text-shadow:3px 4px 0 #370811}
+.hero p{max-width:570px;color:#ddd}
+.hero-art{width:min(100%,310px);max-height:300px;object-fit:contain;justify-self:center;filter:drop-shadow(0 0 25px #f1040440)}
+.wrap{max-width:1120px;margin:auto;padding:30px 22px 65px}
+.intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px;padding:16px 18px;margin-bottom:22px;background:linear-gradient(100deg,#0e0304,#101010);border:1px solid #4a080d}
+.intro strong{display:block;text-transform:uppercase;letter-spacing:.1em}.intro small{color:var(--muted)}
+.nav{display:flex;gap:9px;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+.nav a{padding:10px 13px;border:1px solid #5b0a12;background:#0e0304;text-decoration:none;font:800 12px "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.nav a:hover{background:#4a080d;border-color:var(--red)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.75fr);gap:20px}
+.card{position:relative;padding:clamp(22px,4vw,36px);background:linear-gradient(145deg,#191919,#0d0d0d 76%);border:1px solid #4b0b11;box-shadow:0 18px 48px #000b}
+.card:before{content:"";position:absolute;left:0;top:0;width:90px;height:4px;background:var(--red);box-shadow:0 0 18px #f1040433}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin:0 0 12px}
+label{display:block;margin:15px 0 6px;color:#eee;font:700 15px "Barlow Condensed",sans-serif;letter-spacing:.07em;text-transform:uppercase}
+input,textarea{width:100%;padding:13px 14px;border:1px solid #4a080d;background:#090909;color:#fff;font:600 16px Rajdhani,sans-serif;border-radius:0}
+input:focus,textarea:focus{outline:2px solid var(--red);outline-offset:2px}
+textarea{min-height:145px;resize:vertical}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:7px;margin:5px 0}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:34px;line-height:1;color:#555;cursor:pointer;margin:0}
+.stars label:hover,.stars label:hover~label,.stars input:checked~label{color:#ffca28}
+button{margin-top:18px;padding:13px 22px;border:1px solid var(--red);background:linear-gradient(110deg,#f10404,#1a080b);color:white;font:800 16px "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;box-shadow:0 0 20px #f1040420}
+button:disabled{opacity:.55;cursor:wait}
+.status{min-height:26px;margin:12px 0 0;color:var(--green)}
+.score{font:400 3.3rem "Barlow Condensed",sans-serif;color:var(--green);line-height:1}
+.muted{color:var(--muted)}
+.review{padding:16px 0;border-top:1px solid #4a080d}
+.review:first-of-type{border-top:0}.review-title{font:700 20px "Barlow Condensed",sans-serif;color:#fff}
+.review-stars{color:#ffca28;letter-spacing:2px}.review p{margin:7px 0;color:#d8d8dc;white-space:pre-wrap;overflow-wrap:anywhere}
+.review-meta{font-size:13px;color:#9ea3aa}
+.honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden}
+.site-disclaimer{max-width:1120px;margin:28px auto 22px;padding:14px 18px;border:1px solid #5b0a12;border-left:4px solid var(--red);background:linear-gradient(100deg,#1a080b,#0c0c0c);color:#d7d7dc;font:600 14px/1.55 Rajdhani,sans-serif}
+.site-disclaimer strong{display:block;margin-bottom:3px;color:var(--red);font:800 15px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.site-disclaimer p{margin:0}
+footer{border-top:1px solid #4a080d;padding:25px 18px;text-align:center;background:#070707;color:#888;font-size:11px;letter-spacing:.12em;text-transform:uppercase}footer span{color:var(--red)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:38px 24px}.hero-art{width:min(65vw,240px)}.hero p{margin:auto}.intro{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.nav{width:100%}.nav a{flex:0 0 auto}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="hero">
+ <div><div class="kicker">The Rowdy House • Community Feedback</div><h1>Rate the <span>Housekeeper</span></h1><p>Used the bot? Tell us what works, what needs fixing, and what you'd love to see next. Reviews are checked by the team before appearing publicly.</p></div>
+ <img class="hero-art" src="Gritty%20Red%20Graffiti%20Review%20Clipboard.png?v=1" alt="The Housekeeper review clipboard artwork">
+</header>
+<main class="wrap">
+ <div class="intro"><div><strong>Housekeeper Reviews</strong><small>Real feedback from the people using the bot.</small></div><nav class="nav" aria-label="Site navigation"><a href="index.html">Bot Guide</a><a href="reviews.html" aria-current="page">Reviews</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="about.html">About</a></nav></div>
+ <div class="grid">
+  <section class="card"><h2>Leave a Review</h2><p class="muted">Your rating and comments are sent to our private review queue. Please keep feedback respectful and don't include private information.</p>
+   <form id="review-form">
+    <label for="name">Display name</label><input id="name" name="name" maxlength="40" required autocomplete="nickname" placeholder="What should we call you?">
+    <label>Rating</label><div class="stars" role="radiogroup" aria-label="Rating">
+     <input id="star5" name="rating" type="radio" value="5" required><label for="star5" title="5 stars">★</label>
+     <input id="star4" name="rating" type="radio" value="4"><label for="star4" title="4 stars">★</label>
+     <input id="star3" name="rating" type="radio" value="3"><label for="star3" title="3 stars">★</label>
+     <input id="star2" name="rating" type="radio" value="2"><label for="star2" title="2 stars">★</label>
+     <input id="star1" name="rating" type="radio" value="1"><label for="star1" title="1 star">★</label>
+    </div>
+    <label for="title">Review title</label><input id="title" name="title" maxlength="80" required placeholder="Give your review a headline">
+    <label for="comment">Your review</label><textarea id="comment" name="comment" minlength="10" maxlength="1200" required placeholder="What do you think of Housekeeper?"></textarea>
+    <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    <button id="submit" type="submit">Send Review for Approval</button><p class="status" id="status" role="status" aria-live="polite"></p>
+   </form>
+  </section>
+  <aside class="card"><h2>Community Rating</h2><div class="score" id="average">—</div><div class="review-stars" id="average-stars">☆☆☆☆☆</div><p class="muted"><span id="count">0</span> approved reviews</p><div style="height:1px;background:#4a080d;margin:22px 0"></div><h2>Approved Reviews</h2><div id="reviews"><p class="muted">Loading community feedback…</p></div></aside>
+ </div>
+ <aside class="site-disclaimer" aria-label="Project availability disclaimer"><strong>Personal Project &amp; Availability Notice</strong><p>Housekeeper is currently a personal project maintained for the creator's own use. Any access shared with The Rowdy House community is offered as a courtesy, not as a promise of an ongoing service. The app, bot, website, and individual features may change, be paused, or be discontinued at any time. Continued availability, uninterrupted operation, and future support are not guaranteed. If the project's purpose or availability model changes, this notice will be updated.</p></aside>
+</main>
+<footer>Built for <span>The Rowdy House</span> • Respect the House. Respect the homies.</footer>
+<script>
+const API_BASE = "https://housekeeper-policies.slusherboy.workers.dev";
+const form=document.getElementById("review-form"),statusEl=document.getElementById("status"),submit=document.getElementById("submit");
+const escapeHTML=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function renderReviews(data){
+ const list=document.getElementById("reviews"),items=data.reviews||[],avg=Number(data.average||0);
+ document.getElementById("average").textContent=items.length?avg.toFixed(1):"—";
+ document.getElementById("average-stars").textContent="★".repeat(Math.round(avg))+"☆".repeat(5-Math.round(avg));
+ document.getElementById("count").textContent=String(data.count||items.length);
+ if(!items.length){list.innerHTML='<p class="muted">No approved reviews yet. Be the first to leave one.</p>';return}
+ list.innerHTML=items.map(r=>'<article class="review"><div class="review-title">'+escapeHTML(r.title)+'</div><div class="review-stars">'+"★".repeat(Number(r.rating))+"☆".repeat(5-Number(r.rating))+'</div><p>'+escapeHTML(r.comment)+'</p><div class="review-meta">By '+escapeHTML(r.name)+' • '+new Date(r.created_at).toLocaleDateString()+'</div></article>').join("");
+}
+async function loadReviews(){try{const res=await fetch(API_BASE+"/api/reviews");if(!res.ok)throw new Error("Review service unavailable");renderReviews(await res.json())}catch{document.getElementById("reviews").innerHTML='<p class="muted">Community reviews are temporarily unavailable. Please check back soon.</p>'}}
+form.addEventListener("submit",async e=>{e.preventDefault();statusEl.textContent="Sending your review…";submit.disabled=true;
+ const fd=new FormData(form),payload={name:fd.get("name"),rating:Number(fd.get("rating")),title:fd.get("title"),comment:fd.get("comment"),website:fd.get("website")};
+ try{const res=await fetch(API_BASE+"/api/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});const data=await res.json();if(!res.ok)throw new Error(data.error||"Could not send review.");form.reset();statusEl.textContent="Review submitted! It is now waiting for moderator approval. Thanks for helping improve Housekeeper."; }catch(err){statusEl.textContent=err.message||"Something went wrong. Please try again."}finally{submit.disabled=false}
+});
+loadReviews();
+</script>
+</body></html>
